@@ -1,0 +1,102 @@
+{
+  "tipo": "mensal",
+  "data_coleta": "2026-12-01 15:26:15",
+  "periodo_ini": "2026-12-01",
+  "periodo_fim": "2026-12-01",
+  "total_geral": 1878.97,
+  "total_marcas": 8,
+  "lojas": {
+    "BS": {
+      "nome": "Barra Shopping",
+      "total": 655.0,
+      "cupons": 3,
+      "marcas": 3
+    },
+    "NS": {
+      "nome": "norteshopping",
+      "total": 1004.98,
+      "cupons": 6,
+      "marcas": 3
+    },
+    "RS": {
+      "nome": "Rio Sul",
+      "total": 218.99,
+      "cupons": 2,
+      "marcas": 2
+    }
+  },
+  "marcas": [
+    {
+      "loja_sigla": "BS",
+      "loja_nome": "Barra Shopping",
+      "marca": "borae loja carioca",
+      "marca_normalizada": "borae loja carioca",
+      "total": 432.0,
+      "cupons": 1,
+      "itens": 10
+    },
+    {
+      "loja_sigla": "BS",
+      "loja_nome": "Barra Shopping",
+      "marca": "Adriana Cotrim Acessorios",
+      "marca_normalizada": "adriana cotrim acessorios",
+      "total": 128.0,
+      "cupons": 1,
+      "itens": 1
+    },
+    {
+      "loja_sigla": "BS",
+      "loja_nome": "Barra Shopping",
+      "marca": "casa subliarte presentes afetivos e corporativos",
+      "marca_normalizada": "casa subliarte presentes afetivos e corporativos",
+      "total": 95.0,
+      "cupons": 1,
+      "itens": 1
+    },
+    {
+      "loja_sigla": "NS",
+      "loja_nome": "norteshopping",
+      "marca": "Loja Munira",
+      "marca_normalizada": "loja munira",
+      "total": 570.01,
+      "cupons": 1,
+      "itens": 1
+    },
+    {
+      "loja_sigla": "NS",
+      "loja_nome": "norteshopping",
+      "marca": "ta florido",
+      "marca_normalizada": "ta florido",
+      "total": 270.0,
+      "cupons": 2,
+      "itens": 3
+    },
+    {
+      "loja_sigla": "NS",
+      "loja_nome": "norteshopping",
+      "marca": "al sallam",
+      "marca_normalizada": "al sallam",
+      "total": 164.97,
+      "cupons": 3,
+      "itens": 3
+    },
+    {
+      "loja_sigla": "RS",
+      "loja_nome": "Rio Sul",
+      "marca": "mahre acessorios",
+      "marca_normalizada": "mahre acessorios",
+      "total": 149.0,
+      "cupons": 1,
+      "itens": 1
+    },
+    {
+      "loja_sigla": "RS",
+      "loja_nome": "Rio Sul",
+      "marca": "bahar",
+      "marca_normalizada": "bahar",
+      "total": 69.99,
+      "cupons": 1,
+      "itens": 1
+    }
+  ]
+}

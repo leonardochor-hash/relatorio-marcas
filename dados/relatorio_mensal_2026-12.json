@@ -1,27 +1,27 @@
 {
   "tipo": "mensal",
-  "data_coleta": "2026-12-24 05:08:27",
+  "data_coleta": "2026-12-25 05:26:41",
   "periodo_ini": "2026-12-01",
-  "periodo_fim": "2026-12-24",
-  "total_geral": 557598.56,
-  "total_marcas": 215,
+  "periodo_fim": "2026-12-25",
+  "total_geral": 587372.77,
+  "total_marcas": 216,
   "lojas": {
     "BS": {
       "nome": "Barra Shopping",
-      "total": 230295.96999999997,
-      "cupons": 791,
-      "marcas": 69
+      "total": 243736.94999999998,
+      "cupons": 831,
+      "marcas": 70
     },
     "NS": {
       "nome": "norteshopping",
-      "total": 80913.07000000005,
-      "cupons": 441,
+      "total": 82938.44000000005,
+      "cupons": 453,
       "marcas": 54
     },
     "RS": {
       "nome": "Rio Sul",
-      "total": 246389.51999999996,
-      "cupons": 1271,
+      "total": 260697.37999999998,
+      "cupons": 1318,
       "marcas": 92
     }
   },
@@ -31,27 +31,27 @@
       "loja_nome": "Barra Shopping",
       "marca": "Like an Angel",
       "marca_normalizada": "like an angel",
-      "total": 51788.58,
-      "cupons": 30,
-      "itens": 110
+      "total": 58307.38,
+      "cupons": 34,
+      "itens": 123
     },
     {
       "loja_sigla": "BS",
       "loja_nome": "Barra Shopping",
       "marca": "dream closet",
       "marca_normalizada": "dream closet",
-      "total": 35637.02,
-      "cupons": 75,
-      "itens": 99
+      "total": 37706.62,
+      "cupons": 81,
+      "itens": 105
     },
     {
       "loja_sigla": "BS",
       "loja_nome": "Barra Shopping",
       "marca": "Florescendo",
       "marca_normalizada": "florescendo",
-      "total": 11649.9,
-      "cupons": 35,
-      "itens": 41
+      "total": 13203.9,
+      "cupons": 40,
+      "itens": 46
     },
     {
       "loja_sigla": "BS",
@@ -76,9 +76,9 @@
       "loja_nome": "Barra Shopping",
       "marca": "papelaria da praca",
       "marca_normalizada": "papelaria da praca",
-      "total": 9124.01,
-      "cupons": 40,
-      "itens": 48
+      "total": 9372.01,
+      "cupons": 42,
+      "itens": 50
     },
     {
       "loja_sigla": "BS",
@@ -94,9 +94,9 @@
       "loja_nome": "Barra Shopping",
       "marca": "TIDASSA",
       "marca_normalizada": "tidassa",
-      "total": 7362.8,
-      "cupons": 59,
-      "itens": 116
+      "total": 7853.7,
+      "cupons": 64,
+      "itens": 126
     },
     {
       "loja_sigla": "BS",
@@ -110,20 +110,29 @@
     {
       "loja_sigla": "BS",
       "loja_nome": "Barra Shopping",
-      "marca": "praise joias",
-      "marca_normalizada": "praise joias",
-      "total": 5299.85,
-      "cupons": 24,
-      "itens": 31
+      "marca": "Luminakokedamas",
+      "marca_normalizada": "luminakokedamas",
+      "total": 5552.95,
+      "cupons": 30,
+      "itens": 67
     },
     {
       "loja_sigla": "BS",
       "loja_nome": "Barra Shopping",
-      "marca": "Luminakokedamas",
-      "marca_normalizada": "luminakokedamas",
-      "total": 4726.95,
+      "marca": "praise joias",
+      "marca_normalizada": "praise joias",
+      "total": 5428.85,
+      "cupons": 25,
+      "itens": 32
+    },
+    {
+      "loja_sigla": "BS",
+      "loja_nome": "Barra Shopping",
+      "marca": "Adriana Cotrim Acessorios",
+      "marca_normalizada": "adriana cotrim acessorios",
+      "total": 4322.0,
       "cupons": 26,
-      "itens": 57
+      "itens": 32
     },
     {
       "loja_sigla": "BS",
@@ -142,15 +151,6 @@
       "total": 4098.0,
       "cupons": 11,
       "itens": 11
-    },
-    {
-      "loja_sigla": "BS",
-      "loja_nome": "Barra Shopping",
-      "marca": "Adriana Cotrim Acessorios",
-      "marca_normalizada": "adriana cotrim acessorios",
-      "total": 4016.0,
-      "cupons": 24,
-      "itens": 30
     },
     {
       "loja_sigla": "BS",
@@ -184,18 +184,18 @@
       "loja_nome": "Barra Shopping",
       "marca": "borae loja carioca",
       "marca_normalizada": "borae loja carioca",
-      "total": 2895.0,
-      "cupons": 28,
-      "itens": 77
+      "total": 3069.0,
+      "cupons": 30,
+      "itens": 79
     },
     {
       "loja_sigla": "BS",
       "loja_nome": "Barra Shopping",
       "marca": "corpo em evidencia",
       "marca_normalizada": "corpo em evidencia",
-      "total": 2537.6,
-      "cupons": 18,
-      "itens": 24
+      "total": 2647.5,
+      "cupons": 19,
+      "itens": 25
     },
     {
       "loja_sigla": "BS",
@@ -236,6 +236,15 @@
     {
       "loja_sigla": "BS",
       "loja_nome": "Barra Shopping",
+      "marca": "nur.brand.nur",
+      "marca_normalizada": "nur.brand.nur",
+      "total": 1860.4,
+      "cupons": 13,
+      "itens": 16
+    },
+    {
+      "loja_sigla": "BS",
+      "loja_nome": "Barra Shopping",
       "marca": "atelier jessica anizio",
       "marca_normalizada": "atelier jessica anizio",
       "total": 1829.5,
@@ -245,20 +254,11 @@
     {
       "loja_sigla": "BS",
       "loja_nome": "Barra Shopping",
-      "marca": "nur.brand.nur",
-      "marca_normalizada": "nur.brand.nur",
-      "total": 1818.4,
-      "cupons": 13,
-      "itens": 16
-    },
-    {
-      "loja_sigla": "BS",
-      "loja_nome": "Barra Shopping",
       "marca": "casa subliarte presentes afetivos e corporativos",
       "marca_normalizada": "casa subliarte presentes afetivos e corporativos",
-      "total": 1720.0,
-      "cupons": 14,
-      "itens": 17
+      "total": 1802.0,
+      "cupons": 15,
+      "itens": 18
     },
     {
       "loja_sigla": "BS",
@@ -281,6 +281,15 @@
     {
       "loja_sigla": "BS",
       "loja_nome": "Barra Shopping",
+      "marca": "atelie nilda bezerra",
+      "marca_normalizada": "atelie nilda bezerra",
+      "total": 1393.8,
+      "cupons": 11,
+      "itens": 15
+    },
+    {
+      "loja_sigla": "BS",
+      "loja_nome": "Barra Shopping",
       "marca": "Follow Beachwear",
       "marca_normalizada": "follow beachwear",
       "total": 1371.9,
@@ -299,20 +308,29 @@
     {
       "loja_sigla": "BS",
       "loja_nome": "Barra Shopping",
-      "marca": "atelie nilda bezerra",
-      "marca_normalizada": "atelie nilda bezerra",
-      "total": 1297.8,
-      "cupons": 10,
-      "itens": 14
-    },
-    {
-      "loja_sigla": "BS",
-      "loja_nome": "Barra Shopping",
       "marca": "Parrini Moda Praia",
       "marca_normalizada": "parrini moda praia",
       "total": 1179.5,
       "cupons": 5,
       "itens": 5
+    },
+    {
+      "loja_sigla": "BS",
+      "loja_nome": "Barra Shopping",
+      "marca": "flor de sal e sol croche",
+      "marca_normalizada": "flor de sal e sol croche",
+      "total": 1089.9,
+      "cupons": 5,
+      "itens": 5
+    },
+    {
+      "loja_sigla": "BS",
+      "loja_nome": "Barra Shopping",
+      "marca": "clario velas e aromas",
+      "marca_normalizada": "clario velas e aromas",
+      "total": 988.0,
+      "cupons": 7,
+      "itens": 7
     },
     {
       "loja_sigla": "BS",
@@ -335,15 +353,6 @@
     {
       "loja_sigla": "BS",
       "loja_nome": "Barra Shopping",
-      "marca": "flor de sal e sol croche",
-      "marca_normalizada": "flor de sal e sol croche",
-      "total": 909.9,
-      "cupons": 4,
-      "itens": 4
-    },
-    {
-      "loja_sigla": "BS",
-      "loja_nome": "Barra Shopping",
       "marca": "TATI BEACHWEAR",
       "marca_normalizada": "tati beachwear",
       "total": 898.5,
@@ -353,11 +362,11 @@
     {
       "loja_sigla": "BS",
       "loja_nome": "Barra Shopping",
-      "marca": "clario velas e aromas",
-      "marca_normalizada": "clario velas e aromas",
-      "total": 843.0,
-      "cupons": 6,
-      "itens": 6
+      "marca": "trendy acessorios",
+      "marca_normalizada": "trendy acessorios",
+      "total": 866.4,
+      "cupons": 10,
+      "itens": 15
     },
     {
       "loja_sigla": "BS",
@@ -385,15 +394,6 @@
       "total": 780.0,
       "cupons": 3,
       "itens": 3
-    },
-    {
-      "loja_sigla": "BS",
-      "loja_nome": "Barra Shopping",
-      "marca": "trendy acessorios",
-      "marca_normalizada": "trendy acessorios",
-      "total": 776.5,
-      "cupons": 9,
-      "itens": 14
     },
     {
       "loja_sigla": "BS",
@@ -470,6 +470,15 @@
     {
       "loja_sigla": "BS",
       "loja_nome": "Barra Shopping",
+      "marca": "bel e tob",
+      "marca_normalizada": "bel e tob",
+      "total": 418.4,
+      "cupons": 4,
+      "itens": 6
+    },
+    {
+      "loja_sigla": "BS",
+      "loja_nome": "Barra Shopping",
       "marca": "NOVAPS",
       "marca_normalizada": "novaps",
       "total": 384.0,
@@ -488,29 +497,20 @@
     {
       "loja_sigla": "BS",
       "loja_nome": "Barra Shopping",
+      "marca": "familia el dourado",
+      "marca_normalizada": "familia el dourado",
+      "total": 370.0,
+      "cupons": 5,
+      "itens": 10
+    },
+    {
+      "loja_sigla": "BS",
+      "loja_nome": "Barra Shopping",
       "marca": "ballu",
       "marca_normalizada": "ballu",
       "total": 360.0,
       "cupons": 1,
       "itens": 2
-    },
-    {
-      "loja_sigla": "BS",
-      "loja_nome": "Barra Shopping",
-      "marca": "bel e tob",
-      "marca_normalizada": "bel e tob",
-      "total": 348.5,
-      "cupons": 3,
-      "itens": 5
-    },
-    {
-      "loja_sigla": "BS",
-      "loja_nome": "Barra Shopping",
-      "marca": "familia el dourado",
-      "marca_normalizada": "familia el dourado",
-      "total": 320.0,
-      "cupons": 4,
-      "itens": 9
     },
     {
       "loja_sigla": "BS",
@@ -538,6 +538,15 @@
       "total": 269.9,
       "cupons": 1,
       "itens": 1
+    },
+    {
+      "loja_sigla": "BS",
+      "loja_nome": "Barra Shopping",
+      "marca": "principios elegance",
+      "marca_normalizada": "principios elegance",
+      "total": 259.98,
+      "cupons": 1,
+      "itens": 2
     },
     {
       "loja_sigla": "BS",
@@ -659,6 +668,15 @@
     {
       "loja_sigla": "NS",
       "loja_nome": "norteshopping",
+      "marca": "atelier jessica anizio",
+      "marca_normalizada": "atelier jessica anizio",
+      "total": 7386.36,
+      "cupons": 20,
+      "itens": 20
+    },
+    {
+      "loja_sigla": "NS",
+      "loja_nome": "norteshopping",
       "marca": "papillon dress",
       "marca_normalizada": "papillon dress",
       "total": 6959.79,
@@ -668,20 +686,20 @@
     {
       "loja_sigla": "NS",
       "loja_nome": "norteshopping",
-      "marca": "atelier jessica anizio",
-      "marca_normalizada": "atelier jessica anizio",
-      "total": 6586.38,
-      "cupons": 18,
-      "itens": 18
+      "marca": "mr coat brand",
+      "marca_normalizada": "mr coat brand",
+      "total": 5659.78,
+      "cupons": 9,
+      "itens": 13
     },
     {
       "loja_sigla": "NS",
       "loja_nome": "norteshopping",
-      "marca": "mr coat brand",
-      "marca_normalizada": "mr coat brand",
-      "total": 5339.79,
-      "cupons": 8,
-      "itens": 12
+      "marca": "Luminakokedamas",
+      "marca_normalizada": "luminakokedamas",
+      "total": 4168.4,
+      "cupons": 41,
+      "itens": 64
     },
     {
       "loja_sigla": "NS",
@@ -695,20 +713,11 @@
     {
       "loja_sigla": "NS",
       "loja_nome": "norteshopping",
-      "marca": "Luminakokedamas",
-      "marca_normalizada": "luminakokedamas",
-      "total": 3946.6,
-      "cupons": 38,
-      "itens": 60
-    },
-    {
-      "loja_sigla": "NS",
-      "loja_nome": "norteshopping",
       "marca": "Soul Bella",
       "marca_normalizada": "soul bella",
-      "total": 3623.3,
-      "cupons": 17,
-      "itens": 27
+      "total": 3963.1,
+      "cupons": 19,
+      "itens": 29
     },
     {
       "loja_sigla": "NS",
@@ -731,20 +740,20 @@
     {
       "loja_sigla": "NS",
       "loja_nome": "norteshopping",
+      "marca": "ta florido",
+      "marca_normalizada": "ta florido",
+      "total": 2541.0,
+      "cupons": 28,
+      "itens": 31
+    },
+    {
+      "loja_sigla": "NS",
+      "loja_nome": "norteshopping",
       "marca": "JL BOLSAS",
       "marca_normalizada": "jl bolsas",
       "total": 2509.89,
       "cupons": 10,
       "itens": 11
-    },
-    {
-      "loja_sigla": "NS",
-      "loja_nome": "norteshopping",
-      "marca": "ta florido",
-      "marca_normalizada": "ta florido",
-      "total": 2476.0,
-      "cupons": 27,
-      "itens": 30
     },
     {
       "loja_sigla": "NS",
@@ -760,9 +769,9 @@
       "loja_nome": "norteshopping",
       "marca": "vallo",
       "marca_normalizada": "vallo",
-      "total": 2253.0,
-      "cupons": 22,
-      "itens": 30
+      "total": 2322.0,
+      "cupons": 23,
+      "itens": 31
     },
     {
       "loja_sigla": "NS",
@@ -805,9 +814,9 @@
       "loja_nome": "norteshopping",
       "marca": "anne aco inox",
       "marca_normalizada": "anne aco inox",
-      "total": 1641.2,
-      "cupons": 19,
-      "itens": 38
+      "total": 1691.1,
+      "cupons": 20,
+      "itens": 39
     },
     {
       "loja_sigla": "NS",
@@ -884,6 +893,15 @@
     {
       "loja_sigla": "NS",
       "loja_nome": "norteshopping",
+      "marca": "oculos voltx",
+      "marca_normalizada": "oculos voltx",
+      "total": 711.5,
+      "cupons": 5,
+      "itens": 5
+    },
+    {
+      "loja_sigla": "NS",
+      "loja_nome": "norteshopping",
       "marca": "viva versa",
       "marca_normalizada": "viva versa",
       "total": 666.0,
@@ -925,15 +943,6 @@
       "total": 570.0,
       "cupons": 10,
       "itens": 113
-    },
-    {
-      "loja_sigla": "NS",
-      "loja_nome": "norteshopping",
-      "marca": "oculos voltx",
-      "marca_normalizada": "oculos voltx",
-      "total": 551.6,
-      "cupons": 4,
-      "itens": 4
     },
     {
       "loja_sigla": "NS",
@@ -1138,18 +1147,18 @@
       "loja_nome": "Rio Sul",
       "marca": "dream closet",
       "marca_normalizada": "dream closet",
-      "total": 16535.0,
-      "cupons": 36,
-      "itens": 41
+      "total": 20134.1,
+      "cupons": 42,
+      "itens": 50
     },
     {
       "loja_sigla": "RS",
       "loja_nome": "Rio Sul",
       "marca": "Florescendo",
       "marca_normalizada": "florescendo",
-      "total": 16436.0,
-      "cupons": 49,
-      "itens": 67
+      "total": 17482.0,
+      "cupons": 54,
+      "itens": 74
     },
     {
       "loja_sigla": "RS",
@@ -1165,9 +1174,18 @@
       "loja_nome": "Rio Sul",
       "marca": "Donna Zu moda Feminina",
       "marca_normalizada": "donna zu moda feminina",
-      "total": 10063.1,
-      "cupons": 47,
-      "itens": 69
+      "total": 10382.9,
+      "cupons": 48,
+      "itens": 71
+    },
+    {
+      "loja_sigla": "RS",
+      "loja_nome": "Rio Sul",
+      "marca": "Like an Angel",
+      "marca_normalizada": "like an angel",
+      "total": 9898.18,
+      "cupons": 12,
+      "itens": 24
     },
     {
       "loja_sigla": "RS",
@@ -1201,18 +1219,9 @@
       "loja_nome": "Rio Sul",
       "marca": "ESSE ACESSORIOS",
       "marca_normalizada": "esse acessorios",
-      "total": 7835.9,
-      "cupons": 53,
-      "itens": 85
-    },
-    {
-      "loja_sigla": "RS",
-      "loja_nome": "Rio Sul",
-      "marca": "Like an Angel",
-      "marca_normalizada": "like an angel",
-      "total": 7708.68,
-      "cupons": 10,
-      "itens": 19
+      "total": 7884.9,
+      "cupons": 54,
+      "itens": 86
     },
     {
       "loja_sigla": "RS",
@@ -1228,18 +1237,18 @@
       "loja_nome": "Rio Sul",
       "marca": "bahar",
       "marca_normalizada": "bahar",
-      "total": 6673.89,
-      "cupons": 75,
-      "itens": 225
+      "total": 6833.69,
+      "cupons": 77,
+      "itens": 230
     },
     {
       "loja_sigla": "RS",
       "loja_nome": "Rio Sul",
       "marca": "Silver Joias",
       "marca_normalizada": "silver joias",
-      "total": 6363.2,
-      "cupons": 29,
-      "itens": 68
+      "total": 6538.1,
+      "cupons": 30,
+      "itens": 69
     },
     {
       "loja_sigla": "RS",
@@ -1249,6 +1258,15 @@
       "total": 5826.5,
       "cupons": 33,
       "itens": 39
+    },
+    {
+      "loja_sigla": "RS",
+      "loja_nome": "Rio Sul",
+      "marca": "atelier jessica anizio",
+      "marca_normalizada": "atelier jessica anizio",
+      "total": 5069.87,
+      "cupons": 11,
+      "itens": 13
     },
     {
       "loja_sigla": "RS",
@@ -1264,9 +1282,9 @@
       "loja_nome": "Rio Sul",
       "marca": "rio brasil souvenir",
       "marca_normalizada": "rio brasil souvenir",
-      "total": 4610.0,
-      "cupons": 46,
-      "itens": 128
+      "total": 4645.0,
+      "cupons": 47,
+      "itens": 129
     },
     {
       "loja_sigla": "RS",
@@ -1298,11 +1316,38 @@
     {
       "loja_sigla": "RS",
       "loja_nome": "Rio Sul",
+      "marca": "one by list",
+      "marca_normalizada": "one by list",
+      "total": 3892.0,
+      "cupons": 22,
+      "itens": 28
+    },
+    {
+      "loja_sigla": "RS",
+      "loja_nome": "Rio Sul",
+      "marca": "L1on Store",
+      "marca_normalizada": "l1on store",
+      "total": 3807.5,
+      "cupons": 18,
+      "itens": 25
+    },
+    {
+      "loja_sigla": "RS",
+      "loja_nome": "Rio Sul",
       "marca": "Maralice",
       "marca_normalizada": "maralice",
       "total": 3797.7,
       "cupons": 12,
       "itens": 23
+    },
+    {
+      "loja_sigla": "RS",
+      "loja_nome": "Rio Sul",
+      "marca": "Aquarius Pratas",
+      "marca_normalizada": "aquarius pratas",
+      "total": 3756.4,
+      "cupons": 27,
+      "itens": 37
     },
     {
       "loja_sigla": "RS",
@@ -1316,56 +1361,38 @@
     {
       "loja_sigla": "RS",
       "loja_nome": "Rio Sul",
-      "marca": "L1on Store",
-      "marca_normalizada": "l1on store",
-      "total": 3657.6,
-      "cupons": 17,
-      "itens": 24
-    },
-    {
-      "loja_sigla": "RS",
-      "loja_nome": "Rio Sul",
-      "marca": "one by list",
-      "marca_normalizada": "one by list",
-      "total": 3594.0,
-      "cupons": 21,
-      "itens": 26
-    },
-    {
-      "loja_sigla": "RS",
-      "loja_nome": "Rio Sul",
-      "marca": "atelier jessica anizio",
-      "marca_normalizada": "atelier jessica anizio",
-      "total": 3469.91,
-      "cupons": 9,
-      "itens": 9
+      "marca": "use ammo",
+      "marca_normalizada": "use ammo",
+      "total": 3486.6,
+      "cupons": 26,
+      "itens": 34
     },
     {
       "loja_sigla": "RS",
       "loja_nome": "Rio Sul",
       "marca": "zali acessorios",
       "marca_normalizada": "zali acessorios",
-      "total": 3392.8,
-      "cupons": 36,
-      "itens": 48
-    },
-    {
-      "loja_sigla": "RS",
-      "loja_nome": "Rio Sul",
-      "marca": "Aquarius Pratas",
-      "marca_normalizada": "aquarius pratas",
-      "total": 3266.9,
-      "cupons": 24,
-      "itens": 32
+      "total": 3452.7,
+      "cupons": 37,
+      "itens": 49
     },
     {
       "loja_sigla": "RS",
       "loja_nome": "Rio Sul",
       "marca": "Pratarias da li",
       "marca_normalizada": "pratarias da li",
-      "total": 3233.9,
-      "cupons": 18,
-      "itens": 24
+      "total": 3389.8,
+      "cupons": 19,
+      "itens": 25
+    },
+    {
+      "loja_sigla": "RS",
+      "loja_nome": "Rio Sul",
+      "marca": "chique  atelier",
+      "marca_normalizada": "chique  atelier",
+      "total": 3164.0,
+      "cupons": 28,
+      "itens": 46
     },
     {
       "loja_sigla": "RS",
@@ -1384,24 +1411,6 @@
       "total": 3089.86,
       "cupons": 11,
       "itens": 14
-    },
-    {
-      "loja_sigla": "RS",
-      "loja_nome": "Rio Sul",
-      "marca": "use ammo",
-      "marca_normalizada": "use ammo",
-      "total": 3071.0,
-      "cupons": 23,
-      "itens": 30
-    },
-    {
-      "loja_sigla": "RS",
-      "loja_nome": "Rio Sul",
-      "marca": "chique  atelier",
-      "marca_normalizada": "chique  atelier",
-      "total": 2989.0,
-      "cupons": 26,
-      "itens": 41
     },
     {
       "loja_sigla": "RS",
@@ -1426,18 +1435,18 @@
       "loja_nome": "Rio Sul",
       "marca": "acessorios da tuca",
       "marca_normalizada": "acessorios da tuca",
-      "total": 2451.23,
-      "cupons": 29,
-      "itens": 33
+      "total": 2521.13,
+      "cupons": 30,
+      "itens": 34
     },
     {
       "loja_sigla": "RS",
       "loja_nome": "Rio Sul",
       "marca": "Drika biju rj",
       "marca_normalizada": "drika biju rj",
-      "total": 2387.3,
-      "cupons": 21,
-      "itens": 27
+      "total": 2477.2,
+      "cupons": 22,
+      "itens": 28
     },
     {
       "loja_sigla": "RS",
@@ -1447,6 +1456,15 @@
       "total": 2317.0,
       "cupons": 18,
       "itens": 20
+    },
+    {
+      "loja_sigla": "RS",
+      "loja_nome": "Rio Sul",
+      "marca": "cg joiasmistica",
+      "marca_normalizada": "cg joiasmistica",
+      "total": 2148.8,
+      "cupons": 9,
+      "itens": 13
     },
     {
       "loja_sigla": "RS",
@@ -1487,6 +1505,15 @@
     {
       "loja_sigla": "RS",
       "loja_nome": "Rio Sul",
+      "marca": "jambo sol e mar",
+      "marca_normalizada": "jambo sol e mar",
+      "total": 1889.3,
+      "cupons": 7,
+      "itens": 7
+    },
+    {
+      "loja_sigla": "RS",
+      "loja_nome": "Rio Sul",
       "marca": "Atelie de Ceramica Arte no Forno",
       "marca_normalizada": "atelie de ceramica arte no forno",
       "total": 1700.0,
@@ -1496,11 +1523,11 @@
     {
       "loja_sigla": "RS",
       "loja_nome": "Rio Sul",
-      "marca": "jambo sol e mar",
-      "marca_normalizada": "jambo sol e mar",
-      "total": 1659.4,
+      "marca": "akasha",
+      "marca_normalizada": "akasha",
+      "total": 1654.2,
       "cupons": 6,
-      "itens": 6
+      "itens": 8
     },
     {
       "loja_sigla": "RS",
@@ -1514,20 +1541,20 @@
     {
       "loja_sigla": "RS",
       "loja_nome": "Rio Sul",
-      "marca": "akasha",
-      "marca_normalizada": "akasha",
-      "total": 1504.3,
-      "cupons": 5,
-      "itens": 7
+      "marca": "zure",
+      "marca_normalizada": "zure",
+      "total": 1584.0,
+      "cupons": 6,
+      "itens": 6
     },
     {
       "loja_sigla": "RS",
       "loja_nome": "Rio Sul",
-      "marca": "cg joiasmistica",
-      "marca_normalizada": "cg joiasmistica",
-      "total": 1402.8,
-      "cupons": 8,
-      "itens": 9
+      "marca": "Tryna",
+      "marca_normalizada": "tryna",
+      "total": 1381.0,
+      "cupons": 9,
+      "itens": 14
     },
     {
       "loja_sigla": "RS",
@@ -1546,15 +1573,6 @@
       "total": 1349.98,
       "cupons": 2,
       "itens": 2
-    },
-    {
-      "loja_sigla": "RS",
-      "loja_nome": "Rio Sul",
-      "marca": "Tryna",
-      "marca_normalizada": "tryna",
-      "total": 1302.0,
-      "cupons": 8,
-      "itens": 13
     },
     {
       "loja_sigla": "RS",
@@ -1595,6 +1613,15 @@
     {
       "loja_sigla": "RS",
       "loja_nome": "Rio Sul",
+      "marca": "papelaria da praca",
+      "marca_normalizada": "papelaria da praca",
+      "total": 1064.0,
+      "cupons": 11,
+      "itens": 12
+    },
+    {
+      "loja_sigla": "RS",
+      "loja_nome": "Rio Sul",
       "marca": "Maria Benedita",
       "marca_normalizada": "maria benedita",
       "total": 1010.33,
@@ -1613,11 +1640,20 @@
     {
       "loja_sigla": "RS",
       "loja_nome": "Rio Sul",
-      "marca": "papelaria da praca",
-      "marca_normalizada": "papelaria da praca",
-      "total": 935.0,
-      "cupons": 10,
-      "itens": 11
+      "marca": "xodo do nordeste",
+      "marca_normalizada": "xodo do nordeste",
+      "total": 959.2,
+      "cupons": 5,
+      "itens": 8
+    },
+    {
+      "loja_sigla": "RS",
+      "loja_nome": "Rio Sul",
+      "marca": "Glau Pratas",
+      "marca_normalizada": "glau pratas",
+      "total": 924.1,
+      "cupons": 8,
+      "itens": 9
     },
     {
       "loja_sigla": "RS",
@@ -1640,15 +1676,6 @@
     {
       "loja_sigla": "RS",
       "loja_nome": "Rio Sul",
-      "marca": "zure",
-      "marca_normalizada": "zure",
-      "total": 886.0,
-      "cupons": 4,
-      "itens": 4
-    },
-    {
-      "loja_sigla": "RS",
-      "loja_nome": "Rio Sul",
       "marca": "coollect",
       "marca_normalizada": "coollect",
       "total": 870.0,
@@ -1658,11 +1685,11 @@
     {
       "loja_sigla": "RS",
       "loja_nome": "Rio Sul",
-      "marca": "Glau Pratas",
-      "marca_normalizada": "glau pratas",
-      "total": 854.2,
-      "cupons": 7,
-      "itens": 8
+      "marca": "shanty lingerie",
+      "marca_normalizada": "shanty lingerie",
+      "total": 760.0,
+      "cupons": 6,
+      "itens": 9
     },
     {
       "loja_sigla": "RS",
@@ -1696,9 +1723,9 @@
       "loja_nome": "Rio Sul",
       "marca": "BELLAMARIA COSMETICOS ARTESANAIS",
       "marca_normalizada": "bellamaria cosmeticos artesanais",
-      "total": 558.2,
-      "cupons": 7,
-      "itens": 8
+      "total": 608.1,
+      "cupons": 8,
+      "itens": 9
     },
     {
       "loja_sigla": "RS",
@@ -1739,15 +1766,6 @@
     {
       "loja_sigla": "RS",
       "loja_nome": "Rio Sul",
-      "marca": "shanty lingerie",
-      "marca_normalizada": "shanty lingerie",
-      "total": 440.0,
-      "cupons": 5,
-      "itens": 5
-    },
-    {
-      "loja_sigla": "RS",
-      "loja_nome": "Rio Sul",
       "marca": "lufare semijoias",
       "marca_normalizada": "lufare semijoias",
       "total": 434.7,
@@ -1766,11 +1784,11 @@
     {
       "loja_sigla": "RS",
       "loja_nome": "Rio Sul",
-      "marca": "xodo do nordeste",
-      "marca_normalizada": "xodo do nordeste",
-      "total": 399.6,
-      "cupons": 4,
-      "itens": 4
+      "marca": "kouda",
+      "marca_normalizada": "kouda",
+      "total": 382.0,
+      "cupons": 2,
+      "itens": 2
     },
     {
       "loja_sigla": "RS",
@@ -1877,15 +1895,6 @@
       "marca": "Ayra eyrwear",
       "marca_normalizada": "ayra eyrwear",
       "total": 189.9,
-      "cupons": 1,
-      "itens": 1
-    },
-    {
-      "loja_sigla": "RS",
-      "loja_nome": "Rio Sul",
-      "marca": "kouda",
-      "marca_normalizada": "kouda",
-      "total": 182.0,
       "cupons": 1,
       "itens": 1
     },

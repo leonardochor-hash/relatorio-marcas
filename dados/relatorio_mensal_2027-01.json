@@ -1,10 +1,27 @@
 {
   "tipo": "mensal",
-  "data_coleta": "2027-01-02 05:43:17",
+  "data_coleta": "2027-01-02 12:19:42",
   "periodo_ini": "2027-01-01",
   "periodo_fim": "2027-01-02",
-  "total_geral": 0.0,
-  "total_marcas": 0,
-  "lojas": {},
-  "marcas": []
+  "total_geral": 99.9,
+  "total_marcas": 1,
+  "lojas": {
+    "RS": {
+      "nome": "Rio Sul",
+      "total": 99.9,
+      "cupons": 1,
+      "marcas": 1
+    }
+  },
+  "marcas": [
+    {
+      "loja_sigla": "RS",
+      "loja_nome": "Rio Sul",
+      "marca": "acessorios da tuca",
+      "marca_normalizada": "acessorios da tuca",
+      "total": 99.9,
+      "cupons": 1,
+      "itens": 1
+    }
+  ]
 }

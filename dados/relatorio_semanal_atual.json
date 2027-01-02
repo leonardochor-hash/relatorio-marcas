@@ -1,9 +1,9 @@
 {
   "tipo": "semanal",
-  "data_coleta": "2026-12-31 00:00:00",
+  "data_coleta": "2027-01-02 12:19:42",
   "periodo_ini": "2026-12-28",
-  "periodo_fim": "2026-12-31",
-  "total_geral": 189769.07,
+  "periodo_fim": "2027-01-02",
+  "total_geral": 189868.97,
   "total_marcas": 144,
   "lojas": {
     "BS": {
@@ -20,8 +20,8 @@
     },
     "RS": {
       "nome": "Rio Sul",
-      "total": 52774.41000000001,
-      "cupons": 233,
+      "total": 52874.31000000001,
+      "cupons": 234,
       "marcas": 63
     }
   },
@@ -938,6 +938,15 @@
     {
       "loja_sigla": "RS",
       "loja_nome": "Rio Sul",
+      "marca": "acessorios da tuca",
+      "marca_normalizada": "acessorios da tuca",
+      "total": 634.1,
+      "cupons": 6,
+      "itens": 8
+    },
+    {
+      "loja_sigla": "RS",
+      "loja_nome": "Rio Sul",
       "marca": "Ayra eyrwear",
       "marca_normalizada": "ayra eyrwear",
       "total": 628.8,
@@ -970,15 +979,6 @@
       "total": 562.0,
       "cupons": 2,
       "itens": 2
-    },
-    {
-      "loja_sigla": "RS",
-      "loja_nome": "Rio Sul",
-      "marca": "acessorios da tuca",
-      "marca_normalizada": "acessorios da tuca",
-      "total": 534.2,
-      "cupons": 5,
-      "itens": 7
     },
     {
       "loja_sigla": "RS",
